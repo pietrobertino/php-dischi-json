@@ -1,0 +1,98 @@
+[
+    {
+        "title": "Currents",
+        "artist": "Tame Impala",
+        "cover_url": "https://upload.wikimedia.org/wikipedia/en/9/9b/Tame_Impala_-_Currents.png",
+        "year": "2015",
+        "genre": [
+            "Psychedelic pop",
+            "synth-pop",
+            "Disco",
+            "R&B"
+        ]
+    },
+    {
+        "title": "Random Access Memories",
+        "artist": "Daft Punk",
+        "cover_url": "https://upload.wikimedia.org/wikipedia/en/2/26/Daft_Punk_-_Random_Access_Memories.png",
+        "year": "2013",
+        "genre": [
+            "Electronic",
+            "Disco",
+            "Funk",
+            "Pop"
+        ]
+    },
+    {
+        "title": "Lemonade",
+        "artist": "Beyoncé",
+        "cover_url": "https://upload.wikimedia.org/wikipedia/en/5/53/Beyonce_-_Lemonade_%28Official_Album_Cover%29.png",
+        "year": "2016",
+        "genre": [
+            "R&B",
+            "Pop",
+            "Hip hop",
+            "Rock"
+        ]
+    },
+    {
+        "title": "To Pimp a Butterfly",
+        "artist": "Kendrick Lamar",
+        "cover_url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Kendrick_Lamar_-_To_Pimp_a_Butterfly.png/250px-Kendrick_Lamar_-_To_Pimp_a_Butterfly.png",
+        "year": "2015",
+        "genre": [
+            "Hip hop",
+            "Jazz rap",
+            "Funk",
+            "Soul"
+        ]
+    },
+    {
+        "title": "Blonde",
+        "artist": "Frank Ocean",
+        "cover_url": "https://upload.wikimedia.org/wikipedia/en/a/a0/Blonde_-_Frank_Ocean.jpeg",
+        "year": "2016",
+        "genre": [
+            "R&B",
+            "Pop",
+            "Hip hop",
+            "Soul"
+        ]
+    },
+    {
+        "title": "Melodrama",
+        "artist": "Lorde",
+        "cover_url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Lorde_-_Melodrama.png",
+        "year": "2017",
+        "genre": [
+            "Pop",
+            "Electropop",
+            "Art pop",
+            "Indie pop"
+        ]
+    },
+    {
+        "title": "DAMN.",
+        "artist": "Kendrick Lamar",
+        "cover_url": "https://upload.wikimedia.org/wikipedia/en/5/51/Kendrick_Lamar_-_Damn.png",
+        "year": "2017",
+        "genre": [
+            "Hip hop",
+            "Trap",
+            "Jazz rap",
+            "Funk"
+        ]
+    },
+    {
+        "title": "Anti",
+        "artist": "Rihanna",
+        "cover_url": "https://upload.wikimedia.org/wikipedia/en/3/32/Rihanna_-_Anti.png",
+        "year": "2016",
+        "genre": [
+            "R&B",
+            "Pop",
+            "Hip hop",
+            "Soul"
+        ]
+    }
+]
